@@ -1,0 +1,30 @@
+
+> expense-tracker@0.1.0 build
+> next build --webpack
+
+Ôû▓ Next.js 16.1.6 (webpack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+> [PWA] Compile server
+> [PWA] Compile server
+> [PWA] Compile client (static)
+> [PWA] Auto register service worker with: C:\Users\PC-\.gemini\antigravity\scratch\expense-tracker\node_modules\next-pwa\register.js
+> [PWA] Service worker: C:\Users\PC-\.gemini\antigravity\scratch\expense-tracker\public\sw.js
+> [PWA]   url: /sw.js
+> [PWA]   scope: /
+Ô£ô Compiled successfully in 8.2s
+  Running TypeScript ...
+Failed to compile.
+
+./next.config.ts:2:25
+Type error: Could not find a declaration file for module 'next-pwa'. 'C:/Users/PC-/.gemini/antigravity/scratch/expense-tracker/node_modules/next-pwa/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/next-pwa` if it exists or add a new declaration (.d.ts) file containing `declare module 'next-pwa';`
+
+  1 | import type { NextConfig } from "next";
+> 2 | import withPWAInit from "next-pwa";
+    |                         ^
+  3 |
+  4 | const withPWA = withPWAInit({
+  5 |   dest: "public",
+Next.js build worker exited with code: 1 and signal: null
